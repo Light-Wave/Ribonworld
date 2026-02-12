@@ -1,0 +1,12 @@
+[
+  {
+    "type": "MOD_INFO",
+    "id": "ribonworld",
+    "name": "Ribonworld",
+    "authors": [ "Lightwave" ],
+    "description": "The world generates as a thin ribon between two oceans",
+    "category": "misc_additions",
+    "dependencies": [ "dda" ],
+    "version": "1.0"
+  }
+]

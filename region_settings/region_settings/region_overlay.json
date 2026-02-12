@@ -1,0 +1,14 @@
+[
+  {
+    "type": "region_settings_ocean",
+    "id": "default",
+    "noise_threshold_ocean": 0.25,
+    "ocean_size_min": 100,
+    "ocean_depth": -9,
+    "ocean_start_north": -1,
+    "ocean_start_east": null,
+    "ocean_start_west": null,
+    "ocean_start_south": -1,
+    "sandy_beach_width": 6
+  }
+]
